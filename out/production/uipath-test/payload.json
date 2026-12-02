@@ -1,0 +1,12 @@
+{
+  "caller_id": "5badb313eb1d1e10f355fe7acad0cdb5",
+  "category": "application",
+  "subcategory": "batch job",
+  "cmdb_ci": "afec946a931252107335738efaba10ac",
+  "u_vendor_related": "no",
+  "contact_type": "email",
+  "assignment_group": "d7838333ebda1a10f355fe7acad0cda3",
+  "assigned_to": "5badb313eb1d1e10f355fe7acad0cdb5",
+  "short_description": "TEST - pipeline monitor connectivity test, please close",
+  "description": "Test incident created by the pipeline monitoring engine's UiPath connectivity test at {{now}}. No action needed; please close."
+}

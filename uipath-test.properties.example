@@ -1,0 +1,32 @@
+# Copy to uipath-test.properties and fill in. Do NOT commit or email the filled-in file: it holds the API key.
+
+# The full endpoint URL exactly as the UiPath team gave it
+url=<https://...>
+
+# Usually POST
+method=POST
+
+# The API key. Or leave this as is and set the UIPATH_API_KEY environment variable instead.
+api_key=<paste the key here>
+
+# How the key is sent. Most UiPath endpoints (Orchestrator API triggers) use:
+#   auth_header=Authorization   auth_scheme=Bearer      ->  Authorization: Bearer <key>
+# If the UiPath team said to use a header like X-API-Key, set:
+#   auth_header=X-API-Key       auth_scheme=            ->  X-API-Key: <key>
+auth_header=Authorization
+auth_scheme=Bearer
+
+# Any extra headers they asked for, one per line, e.g. an Orchestrator folder id:
+# header.X-UIPATH-OrganizationUnitId=123456
+
+# What is sent as the request body
+payload_file=payload.json
+
+# Only if this machine reaches the internet through the company proxy, e.g. proxy.company.com:8080
+proxy=
+
+timeout_seconds=60
+
+# If the endpoint answers "202 Accepted" with a Location to check on (UiPath async API triggers),
+# keep checking it for this many minutes. 0 = don't.
+poll_minutes=5
