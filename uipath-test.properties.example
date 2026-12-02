@@ -1,20 +1,27 @@
-# Copy to uipath-test.properties and fill in. Do NOT commit or email the filled-in file: it holds the API key.
+# Copy to uipath-test.properties and fill in. Do NOT commit or email the filled-in file: it holds the app secret.
+# Write just the value after the =, nothing around it.
 
-# The full endpoint URL exactly as the UiPath team gave it
-url=<https://...>
+# The API endpoint the UiPath team gave you (the call that fills in the incident), e.g.
+# api_url=https://cloud.uipath.com/myorg/mytenant/orchestrator_/t/abc123/create-incident
+api_url=
+
+# OAuth 2.0 external application (from the UiPath team)
+app_id=
+# Or leave app_secret empty and set the UIPATH_APP_SECRET environment variable instead.
+app_secret=
+
+# The scopes the UiPath team gave the external application, separated by spaces, e.g.
+# scope=OR.Execution OR.Jobs
+scope=
+
+# Where tokens come from. Leave empty to work it out from api_url:
+#   Automation Cloud (cloud.uipath.com):  https://cloud.uipath.com/identity_/connect/token
+#   Standalone Orchestrator / Automation Suite:  https://<your orchestrator host>/identity/connect/token
+# If the UiPath team gave you a token URL, put it here.
+token_url=
 
 # Usually POST
 method=POST
-
-# The API key. Or leave this as is and set the UIPATH_API_KEY environment variable instead.
-api_key=<paste the key here>
-
-# How the key is sent. Most UiPath endpoints (Orchestrator API triggers) use:
-#   auth_header=Authorization   auth_scheme=Bearer      ->  Authorization: Bearer <key>
-# If the UiPath team said to use a header like X-API-Key, set:
-#   auth_header=X-API-Key       auth_scheme=            ->  X-API-Key: <key>
-auth_header=Authorization
-auth_scheme=Bearer
 
 # Any extra headers they asked for, one per line, e.g. an Orchestrator folder id:
 # header.X-UIPATH-OrganizationUnitId=123456
